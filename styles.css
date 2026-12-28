@@ -11,3 +11,5 @@
 @media(max-width:850px){.checklist-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.checklist-grid{grid-template-columns:1fr}.nav-item{font-size:13px}}
 #careerChecklist .checklist-item:nth-child(n+4){display:none}
+.goal-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:18px}.goal-card strong{display:block;font:800 34px Manrope;margin:12px 0 4px;color:var(--forest)}.goal-card p{color:var(--muted);font-size:12px;margin:0}.goal-settings{max-width:500px}
+@media(max-width:650px){.goal-cards{grid-template-columns:1fr}}
